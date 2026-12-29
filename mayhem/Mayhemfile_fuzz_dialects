@@ -1,0 +1,9 @@
+project: savantenvs/gherkin
+target: fuzz_dialects
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dialects/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dialects
+    libfuzzer: true
+    timeout: 5
